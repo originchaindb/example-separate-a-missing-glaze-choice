@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "id": "Bowl",
+      "glaze": null
+    },
+    {
+      "id": "Cup",
+      "glaze": "Blue"
+    },
+    {
+      "id": "Plate",
+      "glaze": "Clear"
+    }
+  ],
+  [
+    {
+      "id": "Bowl",
+      "pieces": 2
+    }
+  ]
+]
