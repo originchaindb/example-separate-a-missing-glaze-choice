@@ -1,6 +1,6 @@
 # Separate a missing glaze choice
 
-**Craft pottery** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2909) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#separate-a-missing-glaze-choice)
+**Craft pottery** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2909)
 
 **Is clear glaze the same as no decision?** A potter can finish a clear plate, but needs to call back about a bowl whose glaze was never chosen. An empty field carries a useful warning.
 
